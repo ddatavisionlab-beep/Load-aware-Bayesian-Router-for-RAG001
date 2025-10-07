@@ -1,0 +1,7 @@
+{
+  "routes": [
+    {"id": "eu_domain", "region": "EU", "skills": ["pii_guard", "translate"], "weights": [0.8, 0.5, 0.3, -0.4, -0.2]},
+    {"id": "us_general", "region": "US", "skills": ["fast_llm"], "weights": [0.6, 0.7, 0.2, -0.3, -0.1]}
+  ],
+  "penalties": {"latency": 0.4, "cost": 0.3, "compliance": 0.8}
+}
